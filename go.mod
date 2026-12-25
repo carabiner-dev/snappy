@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/carabiner-dev/hasher v0.3.0
-	github.com/carabiner-dev/yamplate v0.1.3
+	github.com/carabiner-dev/yamplate v0.2.0
 	github.com/cli/go-gh/v2 v2.17.1
 	github.com/in-toto/attestation v1.2.0
 	github.com/policylabs/attestation v0.3.1

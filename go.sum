@@ -101,8 +101,8 @@ github.com/carabiner-dev/spdx3 v0.1.0 h1:Q6nMLXV0BhtqDQuwRDOaJDZR670TK4jdOvZqvTW
 github.com/carabiner-dev/spdx3 v0.1.0/go.mod h1:d/t010TrZvYZBeYGpvHeId6QpRvGLlqK7cy0E81npPA=
 github.com/carabiner-dev/vcslocator v0.5.3 h1:E89VygbBAW7rgvtPV0FGP2Zun402RxsWOn++EzEnKDM=
 github.com/carabiner-dev/vcslocator v0.5.3/go.mod h1:ptVwrZbcUssCEiNdjQf07QU6AdyPgmddG9l5XxXOJ+w=
-github.com/carabiner-dev/yamplate v0.1.3 h1:r8CFB7qou0mG84l7wP1rFBcDKStl71FpsGtsRGsR1mU=
-github.com/carabiner-dev/yamplate v0.1.3/go.mod h1:qyRUQzoce92vrcKkKCEK94jTx+Jo5W4PdHXiC7VOCU0=
+github.com/carabiner-dev/yamplate v0.2.0 h1:CP7GaJ1czYdtEDwmR5FJHnW4H4iAXYxsc4C9+MlcA7Q=
+github.com/carabiner-dev/yamplate v0.2.0/go.mod h1:7f27SVMJheQVQxuIMjseLDYYqpBmMp6B1cHUTGTo4hw=
 github.com/cenkalti/backoff/v4 v4.3.0 h1:MyRJ/UdXutAwSAT+s3wNd7MfTIcy71VQueUuFK343L8=
 github.com/cenkalti/backoff/v4 v4.3.0/go.mod h1:Y3VNntkOUPxTVeUxJ/G5vcM//AlwfmyYozVcomhLiZE=
 github.com/cenkalti/backoff/v5 v5.0.3 h1:ZN+IMa753KfX5hd8vVaMixjnqRZ3y8CuJKRKj1xcsSM=
